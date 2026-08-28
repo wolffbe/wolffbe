@@ -17,4 +17,4 @@ I've also written fixes for some of my favourite childhood games:
 - [Löwenzahn 1, Löwenzahn 2 and Löwenzahn 3](https://github.com/wolffbe/loewenzahn123) (Terzio Verlag, Windows, 1997/1999)
 - [Harry Potter and the Philosopher's Stone](https://github.com/wolffbe/hp1) (KnowWonder, Windows, 2001)
 
-Interested in working with me or sharing any feedback? Feel free to drop me a mail at [hi@bjpw.me](mailto:hi@bjpw.me).
+Interested in working with me or sharing any feedback? Feel free to drop me an email at [hi@bjpw.me](mailto:hi@bjpw.me).
