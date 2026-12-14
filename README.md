@@ -9,5 +9,3 @@ Here are some public repositories that showcase my work and research interests:
 | [matcha](https://github.com/wolffbe/matcha) (2025) | Perceptual Hashing | Multimodal media matching service that identifies manipulated copies of images, audio and video | Python, FastAPI, Docker, nginx, Qdrant, pdqhash, chromaprint, OpenAI Whisper | Implemented at an AI trust and safety company |
 | [wesee](https://github.com/wolffbe/wesee-n8n) (2025) | AI Automation | Production-grade deal sourcing automation workflow for VCs | n8n, OpenAI Platform, Microsoft Graph API, Outlook, Notion API | Implemented at a European healthtech VC |
 | [Crossplane AWS Provider](https://github.com/crossplane-contrib/provider-aws) (2021) | Cloud | Implementation of the Amazon Web Services (AWS) Secrets Manager for the infrastructure-as-code platform Crossplane | AWS, Kubernetes, Go | Contributed with this [merged pull request](https://github.com/crossplane-contrib/provider-aws/pull/469) |
-
-Interested in working with me or sharing any feedback? Feel free to drop me an email at [hi@bjpw.me](mailto:hi@bjpw.me).
