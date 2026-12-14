@@ -1,6 +1,4 @@
-Thank you for visiting my GitHub! For a quick introduction about myself, I invite you to visit my [LinkedIn](https://www.linkedin.com/in/wolffbe/). I also post about my product and market research on my [blog](https://medium.com/@wolffbe).
-
-Here are some public repositories that showcase my work and research interests:
+Thank you for visiting my GitHub! Here are some public repositories that showcase my work and research interests:
 
 | Project | Domain | Summary | Technologies | Outcome |
 |--------|--------|---------|--------------|---------|
